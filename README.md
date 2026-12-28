@@ -9,8 +9,9 @@ and custom websites.
 Static site, no build step. Deploys as-is on Vercel.
 
 - `index.html` — the whole page: hero, testimonial strip, problem,
-  interactive diagnostic, offers, process, selected builds
-  (Problem → Build → Result), who you'll work with, FAQ, final CTA.
+  interactive diagnostic, offers (7 priced packages), preview teaser,
+  process, selected builds (Problem → Build → Result), who you'll work
+  with, FAQ, final CTA.
 - `styles.css` — all styling. Mobile-first, visible focus states,
   `prefers-reduced-motion` respected.
 - `script.js` — progressive enhancement only (footer year + the
@@ -22,29 +23,39 @@ files (WebP/poster + lazy loading) so the page stays fast.
 
 ## Placeholders needing Kem's input
 
-1. **Offer prices** — offers currently say "Fixed quote after a scoping
-   call." Add starting prices ("from $X") when confirmed; priced offers
-   convert better.
-2. **Booking link** — CTAs currently open a pre-filled email to
+1. **Booking link** — CTAs currently open a pre-filled email to
    cnokem@gmail.com. Replace with a Cal.com/Calendly link when ready.
-3. **Portrait photo** — the "KO" monogram in the About section is a
+2. **Portrait photo** — the "KO" monogram in the About section is a
    placeholder. Replace with a real portrait (WebP, descriptive alt text).
-4. **Testimonial videos** — two videos recovered from the old site
+3. **Testimonial videos** — two videos recovered from the old site
    (Foday Kromah; David) are wired into the trust strip at
    `assets/testimonials/testimonial-1.mp4` / `testimonial-2.mp4` with
    posters and `preload="none"`. The binary files are added to the branch
    separately (the snapshot push is UTF-8 only); until they land, the
    players will not load in preview. Captions tracks and transcripts
    still need adding. No invented names, quotes or ratings.
-5. **Project links & results** — selected builds describe capabilities
+4. **Project links & results** — selected builds describe capabilities
    only. Add live links and verified results/metrics when available.
-6. **Social share image** — add an `og:image` (1200×630) once a portrait
+5. **Social share image** — add an `og:image` (1200×630) once a portrait
    or share graphic exists.
 
 ## Notes
 
 - Positioning: custom software with AI built in. CRM/GoHighLevel/A2P
-  appears only as integration proof under Offer 01, not as the headline.
+  appears only as integration proof under the AI Business System
+  package, not as the headline.
+- Pricing (confirmed by Kem 2026-12-28): AI Build Plan from $250
+  (3–5 days, credited toward build); Startup Launch from $750
+  (1–2 weeks); AI Business System from $1,500 (2–4 weeks); SaaS /
+  Custom App MVP from $3,500 (4–8 weeks, funded phases); Industry
+  SaaS Launch from $5,000 (6–8 weeks); Industry Platform from $10,000
+  (8–12 weeks); Care & Optimisation from $250/month. "From" prices;
+  final fixed quote after Build Plan/call; phases funded before build;
+  third-party/API/hosting/messaging costs excluded.
+- Roadmap (later, not built): interactive product preview/configurator
+  and demo videos per package so prospects can see what their product
+  would look like. The page carries a "Preview your product" teaser
+  with an email walkthrough CTA — no demo links yet, do not invent any.
 - Contact routes: cnokem@gmail.com, LinkedIn, Behance, Upwork, Fiverr.
 - Canonical domain assumed: https://kemonyema.com/ — update the
   `<link rel="canonical">` and Open Graph URL if the live domain differs.
