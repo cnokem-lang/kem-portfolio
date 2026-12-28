@@ -9,7 +9,7 @@ and custom websites.
 Static site, no build step. Deploys as-is on Vercel.
 
 - `index.html` — the whole page: hero, testimonial strip, problem,
-  interactive diagnostic, offers (7 priced packages), preview teaser,
+  interactive diagnostic, offers (9 priced packages), preview teaser,
   process, selected builds (Problem → Build → Result), who you'll work
   with, FAQ, final CTA.
 - `styles.css` — all styling. Mobile-first, visible focus states,
@@ -40,7 +40,11 @@ files (WebP/poster + lazy loading) so the page stays fast.
   appears only as integration proof under the AI Business System
   package, not as the headline.
 - Pricing (confirmed by Kem 2026-12-28): AI Build Plan from $250
-  (3–5 days, credited toward build); Startup Launch from $750
+  (3–5 days, credited toward build); Simple Business Website $300 flat
+  (3–5 days, up to 5 pages, deployed on their domain, domain/hosting
+  purchase excluded); Business Website + AI Starter $500 flat (~1 week,
+  everything in Simple plus AI chat assistant, lead capture, booking
+  flows, analytics); Startup Launch from $750
   (1–2 weeks); AI Business System from $1,500 (2–4 weeks); SaaS /
   Custom App MVP from $3,500 (4–8 weeks, funded phases); Industry
   SaaS Launch from $5,000 (6–8 weeks); Industry Platform from $10,000
@@ -51,21 +55,29 @@ files (WebP/poster + lazy loading) so the page stays fast.
   and demo videos per package so prospects can see what their product
   would look like. The page carries a "Preview your product" teaser
   with an email walkthrough CTA — no demo links yet, do not invent any.
-- Portrait: Kem's own photo (supplied 2026-12-28), cropped/resized only
-  to 800×1000 JPEG at `assets/kem-portrait.jpg`, used in the hero, the
-  About section and as `og:image` / `twitter:image`. The binary is on
-  the branch (added separately; the snapshot push is UTF-8 only).
-- Design (overhaul 2026-12-28, Kem's feedback): denim-blue palette
-  sampled from the jacket in his portrait — primary `#276697` (median
-  jacket pixel; mean `#2e6491`), derived navy `#0b2438`/`#071826`,
-  sky `#a8cbe4` and mist `#e9f2f8` tints. **White hero and header**
-  (Kem rejected the dark hero): oversized navy headline with denim
-  gradient accent, arched portrait over a denim shape, white system
-  card. Dark navy reserved for the premium $5,000/$10,000 cards,
-  diagnostic result, final CTA and footer. Diagnostic questions inside
-  their cards; offers as entry banner + 3 flagship cards + premium
-  duo + care strip. Verified section by section with screenshots
-  (desktop 1440 + mobile 390) before pushing.
+- Portrait: Kem's chosen edit (2026-12-28) — plain sky-blue background,
+  jacket recoloured royal blue (he picked sky over yellow/coral/mint/
+  plain) — converted to 800×1000 JPEG at `assets/kem-portrait.jpg`,
+  used in the hero, the About section and as `og:image` /
+  `twitter:image`. Previous denim portrait backed up locally as
+  `kem-portrait-old-denim.jpg`. The binary goes on the branch
+  separately; the snapshot push is UTF-8 only.
+- Design (v4 royal/sky retune 2026-12-28, following v3's modernisation
+  after Kem said the denim palette read "a little old"): palette tuned
+  to the portrait — royal primary `#1e40d8` (jacket sampled median
+  `#10388e`, mean `#1a4195`, brightened for screen), azure `#2f7de1`,
+  sky accent `#99c5f5` (sampled portrait background), ink-navy
+  `#06142b`, mist `#e3eefc`. Sora headings + Inter body, royal gradient
+  CTAs, glass chips/cards, bento radii. **White hero and header** (Kem
+  rejected the dark hero): oversized ink headline with royal gradient
+  accent, arched sky-background portrait over a sky-to-royal shape,
+  white glass system card; About portrait carries a sky offset block.
+  Dark ink-navy reserved for the premium $5,000/$10,000 cards,
+  diagnostic result, final CTA and footer. Diagnostic questions
+  inside their cards; offers as entry banner + start-small duo
+  ($300/$500) + 3 flagship cards + premium duo + care strip. Verified
+  section by section with screenshots (desktop 1440 + mobile 390) in
+  `screenshots/v4/` before pushing; Kem approves screenshots first.
 - Contact routes: cnokem@gmail.com, LinkedIn, Behance, Upwork, Fiverr.
 - Canonical domain assumed: https://kemonyema.com/ — update the
   `<link rel="canonical">` and Open Graph URL if the live domain differs.
