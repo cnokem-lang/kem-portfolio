@@ -6,7 +6,7 @@
   <title>Kem Onyema — Custom Apps &amp; Websites with AI at the Core</title>
   <meta name="description" content="Kem Onyema builds custom apps, AI-integrated business systems, SaaS products and websites for businesses and startups that want software that does real work.">
   <meta name="author" content="Kem Onyema">
-  <meta name="theme-color" content="#17131f">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://kemonyema.com/">
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -23,7 +23,7 @@
   <meta name="twitter:description" content="Custom apps, AI-integrated systems, SaaS products and websites for businesses and startups.">
   <meta name="twitter:image" content="https://kemonyema.com/assets/kem-portrait.jpg">
   <meta name="twitter:image:alt" content="Kem Onyema">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317131f'/%3E%3Cpath d='M20 14v36M20 32l16-18M22 30l18 20' stroke='%23a78bfa' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23276697'/%3E%3Cpath d='M20 14v36M20 32l16-18M22 30l18 20' stroke='%23ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -36,7 +36,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="Kem Onyema — home">
-        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#17131f"/><path d="M20 14v36M20 32l16-18M22 30l18 20" stroke="#a78bfa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#276697"/><path d="M20 14v36M20 32l16-18M22 30l18 20" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
         <span>Kem Onyema</span>
       </a>
       <nav class="site-nav" aria-label="Main">
@@ -62,9 +62,13 @@
             <a class="btn btn-ghost" href="#work">See selected builds</a>
           </div>
           <p class="hero-note">Tell me what you are trying to build or fix. I will tell you plainly whether I can help, what it would take, and what it would cost — before you commit to anything.</p>
+          <ul class="hero-chips" aria-label="What I build">
+            <li>Custom apps</li><li>AI systems</li><li>SaaS products</li><li>Websites</li>
+          </ul>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="system-card">
+        <div class="hero-visual">
+          <img class="hero-portrait" src="assets/kem-portrait.jpg" alt="Kem Onyema" width="800" height="1000" fetchpriority="high" decoding="async">
+          <div class="system-card" aria-hidden="true">
             <div class="system-head">
               <span class="dot"></span><span class="dot"></span><span class="dot"></span>
               <span class="system-title">your-business / system</span>
@@ -168,7 +172,7 @@
 
         <form id="diagnostic-form" novalidate>
           <fieldset>
-            <legend>1. What is costing you the most time or money right now?</legend>
+            <legend><span class="q-num" aria-hidden="true">1</span><span>What is costing you the most time or money right now?</span></legend>
             <label><input type="radio" name="pain" value="leads"> Leads and enquiries slip through — follow-up is slow or inconsistent</label>
             <label><input type="radio" name="pain" value="manual"> Repetitive manual work — data entry, reminders, reports, copy-pasting between tools</label>
             <label><input type="radio" name="pain" value="product"> I have a product idea and need something real people can sign up for and use</label>
@@ -176,7 +180,7 @@
           </fieldset>
 
           <fieldset>
-            <legend>2. What do you already have in place?</legend>
+            <legend><span class="q-num" aria-hidden="true">2</span><span>What do you already have in place?</span></legend>
             <label><input type="radio" name="stack" value="tools"> A CRM and other tools, but they are not connected</label>
             <label><input type="radio" name="stack" value="website"> A website, but nothing behind it</label>
             <label><input type="radio" name="stack" value="idea"> Mostly an idea — little or nothing built yet</label>
@@ -184,7 +188,7 @@
           </fieldset>
 
           <fieldset>
-            <legend>3. What would success look like in the next 90 days?</legend>
+            <legend><span class="q-num" aria-hidden="true">3</span><span>What would success look like in the next 90 days?</span></legend>
             <label><input type="radio" name="goal" value="automate"> Hours back every week and nothing falling through the cracks</label>
             <label><input type="radio" name="goal" value="launch"> A launched product real users can try</label>
             <label><input type="radio" name="goal" value="convert"> More enquiries and sales from the traffic we already get</label>
@@ -198,7 +202,7 @@
         <div class="diagnostic-result" id="diagnostic-result" role="status" aria-live="polite" hidden>
           <h3 id="result-title"></h3>
           <p id="result-body"></p>
-          <p><a class="btn btn-small" id="result-cta" href="mailto:cnokem@gmail.com?subject=Project%20enquiry%20—%20custom%20app%20%2F%20website">Talk it through with me</a></p>
+          <p><a class="btn btn-small btn-light" id="result-cta" href="mailto:cnokem@gmail.com?subject=Project%20enquiry%20—%20custom%20app%20%2F%20website">Talk it through with me</a></p>
         </div>
         <noscript><p class="form-hint">The diagnostic needs JavaScript. Or skip it — email me what you are trying to build and I will reply with the same recommendation.</p></noscript>
       </div>
@@ -211,25 +215,24 @@
         <h2 id="offers-heading">Packages, with prices up front</h2>
         <p class="section-lede">Seven ways to work with me, from a $250 plan to a full industry platform. Prices are starting points (&ldquo;from&rdquo;): your final fixed quote is agreed in writing after the Build Plan or a short call, before any work starts. Larger builds are split into phases, and each phase is funded before it is built. Third-party costs — AI/API usage, hosting, domains, messaging — are excluded and billed at cost. If a smaller build solves your problem, I will say so.</p>
 
-        <h3 class="offer-group">Start here</h3>
-        <div class="offer-grid offer-grid-2">
-          <article class="offer">
-            <p class="offer-kicker">Package 01 · Know before you build</p>
+        <article class="offer-entry">
+          <div>
+            <p class="offer-kicker">Package 01 · Start here · Know before you build</p>
             <h3>AI Build Plan</h3>
-            <p class="offer-time">3–5 days</p>
-            <p>An audit of your idea or business: what to build, where AI actually helps (and where it does not), what it will take, and a fixed quote for the build. You keep the plan either way.</p>
-            <ul>
-              <li>Written build plan: scope, features, timeline, fixed quote</li>
-              <li>Where AI earns its place in your workflow — and where it is hype</li>
-              <li>Credited in full toward your build if you proceed with me</li>
-            </ul>
-            <p class="offer-price">From $250</p>
-            <a class="btn btn-small btn-ghost" href="mailto:cnokem@gmail.com?subject=AI%20Build%20Plan%20enquiry">Start with a plan</a>
-          </article>
+            <p>An audit of your idea or business: what to build, where AI actually helps (and where it does not), what it will take, and a fixed quote for the build. Written plan with scope, features and timeline — you keep it either way, and it is credited in full toward your build if you proceed with me. <strong>3–5 days.</strong></p>
+          </div>
+          <div class="entry-side">
+            <p class="entry-price"><small>from</small> $250</p>
+            <a class="btn btn-light" href="mailto:cnokem@gmail.com?subject=AI%20Build%20Plan%20enquiry">Start with a plan</a>
+          </div>
+        </article>
 
+        <h3 class="offer-group">Core builds</h3>
+        <div class="offer-grid offer-grid-3">
           <article class="offer">
             <p class="offer-kicker">Package 02 · Idea to online presence</p>
             <h3>Startup Launch</h3>
+            <p class="offer-price"><small>from</small> $750</p>
             <p class="offer-time">1–2 weeks</p>
             <p>For startups that need to look real and start taking enquiries: brand basics plus a custom website built around your brand and how your business actually works.</p>
             <ul>
@@ -238,32 +241,30 @@
               <li>Contact and booking wired to your inbox or CRM</li>
               <li>Basic SEO and analytics set up from day one</li>
             </ul>
-            <p class="offer-price">From $750</p>
-            <a class="btn btn-small btn-ghost" href="mailto:cnokem@gmail.com?subject=Startup%20Launch%20enquiry">Launch my startup</a>
+            <a class="btn btn-ghost btn-block" href="mailto:cnokem@gmail.com?subject=Startup%20Launch%20enquiry">Launch my startup</a>
           </article>
-        </div>
 
-        <h3 class="offer-group">Core builds</h3>
-        <div class="offer-grid offer-grid-2">
           <article class="offer offer-featured">
-            <p class="offer-kicker">Package 03 · The core build</p>
+            <p class="offer-badge">Core build</p>
+            <p class="offer-kicker">Package 03 · AI in your workflow</p>
             <h3>AI Business System</h3>
+            <p class="offer-price"><small>from</small> $1,500</p>
             <p class="offer-time">2–4 weeks</p>
-            <p>A custom app or internal system with AI integrated into how your business already works: lead capture and instant follow-up, AI chat and voice agents, dashboards, and automations that remove repetitive work.</p>
+            <p>A custom app or internal system with AI integrated into your workflow: instant lead follow-up, AI chat and voice agents, dashboards and automations.</p>
             <ul>
-              <li>AI assistant/chatbot built on your data and your process, not generic demos</li>
+              <li>AI assistant/chatbot built on your data and process — not generic demos</li>
               <li>CRM, lead capture and follow-up automation connected end to end</li>
-              <li>Integrations with the tools you already use — GoHighLevel, HubSpot, Pipedrive, SMS and A2P 10DLC messaging, payments, calendars and inboxes</li>
-              <li>Admin dashboard and handover documentation, so you are not locked in to me</li>
+              <li>Integrations: GoHighLevel, HubSpot, Pipedrive, SMS/A2P 10DLC, payments, calendars, inboxes</li>
+              <li>Admin dashboard and handover docs — no lock-in to me</li>
             </ul>
-            <p class="offer-price">From $1,500</p>
-            <a class="btn btn-small" href="mailto:cnokem@gmail.com?subject=AI%20Business%20System%20enquiry">Build my system</a>
+            <a class="btn btn-block" href="mailto:cnokem@gmail.com?subject=AI%20Business%20System%20enquiry">Build my system</a>
           </article>
 
           <article class="offer">
             <p class="offer-kicker">Package 04 · Idea to product</p>
             <h3>SaaS / Custom App MVP</h3>
-            <p class="offer-time">4–8 weeks, in funded phases</p>
+            <p class="offer-price"><small>from</small> $3,500</p>
+            <p class="offer-time">4–8 weeks · funded phases</p>
             <p>From idea to a working product people can sign up for, use and pay for. We cut the scope to the smallest version that proves the idea, build it properly, and leave room to grow.</p>
             <ul>
               <li>Accounts, subscriptions and payments wired in from day one</li>
@@ -271,8 +272,7 @@
               <li>Built in phases — each phase scoped, priced and funded before it starts</li>
               <li>Deployed and live, with a clear path for version two</li>
             </ul>
-            <p class="offer-price">From $3,500</p>
-            <a class="btn btn-small btn-ghost" href="mailto:cnokem@gmail.com?subject=SaaS%20%2F%20MVP%20enquiry">Build my MVP</a>
+            <a class="btn btn-ghost btn-block" href="mailto:cnokem@gmail.com?subject=SaaS%20%2F%20MVP%20enquiry">Build my MVP</a>
           </article>
         </div>
 
@@ -281,6 +281,7 @@
           <article class="offer offer-premium">
             <p class="offer-kicker">Package 05 · Industry SaaS</p>
             <h3>Industry SaaS Launch</h3>
+            <p class="offer-price"><small>from</small> $5,000</p>
             <p class="offer-time">6–8 weeks</p>
             <p>A SaaS product customised for one industry — real estate, clinics, coaches and agencies, or yours — with the workflows your market actually runs on, not a generic template with your logo on it.</p>
             <ul>
@@ -289,13 +290,13 @@
               <li>AI assistant trained on your business, answering and qualifying around the clock</li>
               <li>CRM and automation integrations, plus 30 days of post-launch support</li>
             </ul>
-            <p class="offer-price">From $5,000</p>
-            <a class="btn btn-small" href="mailto:cnokem@gmail.com?subject=Industry%20SaaS%20Launch%20enquiry">Build for my industry</a>
+            <a class="btn btn-light btn-block" href="mailto:cnokem@gmail.com?subject=Industry%20SaaS%20Launch%20enquiry">Build for my industry</a>
           </article>
 
           <article class="offer offer-premium offer-premium-top">
             <p class="offer-kicker">Package 06 · The full platform</p>
             <h3>Industry Platform</h3>
+            <p class="offer-price"><small>from</small> $10,000</p>
             <p class="offer-time">8–12 weeks</p>
             <p>The complete platform for your industry: multi-tenant, customer-facing, and built to scale with your business — the system your whole operation runs on.</p>
             <ul>
@@ -304,8 +305,7 @@
               <li>Admin, reporting, API and third-party integrations, and data migration</li>
               <li>Team training, a product roadmap, and 60–90 days of priority support</li>
             </ul>
-            <p class="offer-price">From $10,000</p>
-            <a class="btn btn-small" href="mailto:cnokem@gmail.com?subject=Industry%20Platform%20enquiry">Build my platform</a>
+            <a class="btn btn-light btn-block" href="mailto:cnokem@gmail.com?subject=Industry%20Platform%20enquiry">Build my platform</a>
           </article>
         </div>
 
@@ -316,8 +316,8 @@
             <p>Updates, improvements, AI tuning and reporting, so what we built keeps getting better instead of quietly going stale.</p>
           </div>
           <div class="offer-wide-side">
-            <p class="offer-price">From $250/month</p>
-            <a class="btn btn-small btn-ghost" href="mailto:cnokem@gmail.com?subject=Care%20%26%20Optimisation%20enquiry">Keep it improving</a>
+            <p class="offer-price"><small>from</small> $250<small> /month</small></p>
+            <a class="btn btn-ghost" href="mailto:cnokem@gmail.com?subject=Care%20%26%20Optimisation%20enquiry">Keep it improving</a>
           </div>
         </article>
 
@@ -456,7 +456,7 @@
           <article class="build build-cta">
             <h3>Your build could be next</h3>
             <p>An AI system for your business, a SaaS product, or a website that finally sells. Tell me what you are working on and I will tell you how I would build it.</p>
-            <a class="btn btn-small" href="mailto:cnokem@gmail.com?subject=Project%20enquiry%20—%20custom%20app%20%2F%20website">Book a call</a>
+            <a class="btn btn-small btn-light" href="mailto:cnokem@gmail.com?subject=Project%20enquiry%20—%20custom%20app%20%2F%20website">Book a call</a>
           </article>
         </div>
       </div>
@@ -533,8 +533,8 @@
         <h2 id="cta-heading">Tell me what you are trying to build.</h2>
         <p>An app, a system with AI inside it, a SaaS product, or a website that finally does its job. One short call and you will know whether I can help, what I would build, and what it would cost.</p>
         <div class="cta-row cta-center">
-          <a class="btn" href="mailto:cnokem@gmail.com?subject=Project%20enquiry%20—%20custom%20app%20%2F%20website">Book a call</a>
-          <a class="btn btn-ghost" href="mailto:cnokem@gmail.com">cnokem@gmail.com</a>
+          <a class="btn btn-light" href="mailto:cnokem@gmail.com?subject=Project%20enquiry%20—%20custom%20app%20%2F%20website">Book a call</a>
+          <a class="btn btn-ghost-light" href="mailto:cnokem@gmail.com">cnokem@gmail.com</a>
         </div>
       </div>
     </section>

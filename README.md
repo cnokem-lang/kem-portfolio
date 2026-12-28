@@ -52,9 +52,20 @@ files (WebP/poster + lazy loading) so the page stays fast.
   would look like. The page carries a "Preview your product" teaser
   with an email walkthrough CTA — no demo links yet, do not invent any.
 - Portrait: Kem's own photo (supplied 2026-12-28), cropped/resized only
-  to 800×1000 JPEG at `assets/kem-portrait.jpg`, used in the About
-  section and as `og:image` / `twitter:image`. The binary is added to
-  the branch separately (the snapshot push is UTF-8 only).
+  to 800×1000 JPEG at `assets/kem-portrait.jpg`, used in the hero, the
+  About section and as `og:image` / `twitter:image`. The binary is on
+  the branch (added separately; the snapshot push is UTF-8 only).
+- Design (overhaul 2026-12-28, Kem's feedback): denim-blue palette
+  sampled from the jacket in his portrait — primary `#276697` (median
+  jacket pixel; mean `#2e6491`), derived navy `#0b2438`/`#071826`,
+  sky `#a8cbe4` and mist `#e9f2f8` tints. **White hero and header**
+  (Kem rejected the dark hero): oversized navy headline with denim
+  gradient accent, arched portrait over a denim shape, white system
+  card. Dark navy reserved for the premium $5,000/$10,000 cards,
+  diagnostic result, final CTA and footer. Diagnostic questions inside
+  their cards; offers as entry banner + 3 flagship cards + premium
+  duo + care strip. Verified section by section with screenshots
+  (desktop 1440 + mobile 390) before pushing.
 - Contact routes: cnokem@gmail.com, LinkedIn, Behance, Upwork, Fiverr.
 - Canonical domain assumed: https://kemonyema.com/ — update the
   `<link rel="canonical">` and Open Graph URL if the live domain differs.
