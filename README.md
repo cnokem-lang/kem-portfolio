@@ -25,19 +25,14 @@ files (WebP/poster + lazy loading) so the page stays fast.
 
 1. **Booking link** — CTAs currently open a pre-filled email to
    cnokem@gmail.com. Replace with a Cal.com/Calendly link when ready.
-2. **Portrait photo** — the "KO" monogram in the About section is a
-   placeholder. Replace with a real portrait (WebP, descriptive alt text).
-3. **Testimonial videos** — two videos recovered from the old site
-   (Foday Kromah; David) are wired into the trust strip at
+2. **Testimonial captions & transcripts** — two videos recovered from
+   the old site (Foday Kromah; David) are wired into the trust strip at
    `assets/testimonials/testimonial-1.mp4` / `testimonial-2.mp4` with
-   posters and `preload="none"`. The binary files are added to the branch
-   separately (the snapshot push is UTF-8 only); until they land, the
-   players will not load in preview. Captions tracks and transcripts
-   still need adding. No invented names, quotes or ratings.
-4. **Project links & results** — selected builds describe capabilities
+   posters and `preload="none"`, and the binary files are on the branch.
+   Captions tracks and transcripts still need adding. No invented
+   names, quotes or ratings.
+3. **Project links & results** — selected builds describe capabilities
    only. Add live links and verified results/metrics when available.
-5. **Social share image** — add an `og:image` (1200×630) once a portrait
-   or share graphic exists.
 
 ## Notes
 
@@ -56,6 +51,10 @@ files (WebP/poster + lazy loading) so the page stays fast.
   and demo videos per package so prospects can see what their product
   would look like. The page carries a "Preview your product" teaser
   with an email walkthrough CTA — no demo links yet, do not invent any.
+- Portrait: Kem's own photo (supplied 2026-12-28), cropped/resized only
+  to 800×1000 JPEG at `assets/kem-portrait.jpg`, used in the About
+  section and as `og:image` / `twitter:image`. The binary is added to
+  the branch separately (the snapshot push is UTF-8 only).
 - Contact routes: cnokem@gmail.com, LinkedIn, Behance, Upwork, Fiverr.
 - Canonical domain assumed: https://kemonyema.com/ — update the
   `<link rel="canonical">` and Open Graph URL if the live domain differs.
